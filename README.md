@@ -71,6 +71,7 @@ Rick's talks:
 - [DynamoDB Toolbox](https://github.com/jeremydaly/dynamodb-toolbox) - An open source project from Jeremy Daly that provides a number of helpful utilities for working with single-table designs in JavaScript. Unofficial winner of the 2019 Best Logo in Open Source award.
 - [Dynamoose](https://github.com/dynamoose/dynamoose/) - An open source modeling tool for Node.js projects, inspired by Mongoose.
 - [Dynamode](https://github.com/blazejkustra/dynamode) - An open-source strongly typed modeling tool for TypeScript projects.
+- [dynotable-orm](https://github.com/dynotable/dynamodb-orm) - An MIT-licensed TypeScript ORM that uses Zod or any Standard Schema to type DynamoDB keys, updates, and queries. Includes a codemod for migrating from Dynamoose.
 - [DynamoDB Read Stream](https://github.com/AlexHladin/dynamodb-read-stream) - An open-source tool for reading data chunk by chunk. This tool is created for handling DynamoDB limitation for one response (1 MB).
 - [dynamodb-partiql-parser](https://github.com/dynotable/dynamodb-partiql-parser) - A PartiQL parser and linter for DynamoDB in pure TypeScript with zero dependencies. Flags constructs DynamoDB rejects (JOIN, GROUP BY, LIMIT, and more) before you send the statement, with quick fixes where a rewrite exists.
 - [dynamodb-reserved-words](https://github.com/dynotable/dynamodb-reserved-words) - The complete list of 573 DynamoDB reserved words as a zero-dependency package, with helpers to check attribute names and generate ExpressionAttributeNames aliases.
