@@ -63,6 +63,8 @@ Rick's talks:
 ## Tools
 
 - [DocKit](https://www.geekfun.club/products/dockit/) - Open-source cross-platform GUI client for DynamoDB. Features PartiQL editor, visual query builder, inline data editing, table management with metrics, import/export, DynamoDB Local support, and AI-assisted query generation.
+- [Tabularis](https://github.com/TabularisDB/tabularis) - Open-source database client with a DynamoDB plugin for browsing tables, running PartiQL queries, and editing items.
+- [Beekeeper Studio](https://www.beekeeperstudio.io/db/dynamodb-client/) - A cross-platform GUI client for DynamoDB and DynamoDB Local, with PartiQL queries, table browsing, and inline editing (paid tier).
 - [Dynoport](https://www.npmjs.com/package/dynoport) - A CLI tool that allows you to easily import and export data from a specified DynamoDB table. 
 - [Dynobase](https://dynobase.dev/) - Handy tool that makes it easy to view and manipulate your tables, generate application code, and more.
 - [NoSQL Workbench For Amazon DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/workbench.html) - A tool similar MySQL workbench that lets you model data and interact with your tables without going to the AWS console.
@@ -92,6 +94,8 @@ Rick's talks:
 - [Dynamo-ts](https://github.com/hexlabsio/dynamo-ts) - DynamoDB + TypeScript made simple - An easier way to interact with DynamoDB using TypeScript.
 - [Dynomate](https://dynomate.io) - Cross-platform DynamoDB GUI client for desktop built with Rust and Tauri. Provides a fast multi-tab UI for browsing tables, running queries, managing items, authenticating with AWS profiles (including SSO & MFA) and more.
 - [dynq](https://github.com/benward2301/dynq) - An analytic query and data processing CLI tool for DynamoDB that uses jq filters to target, transform, and aggregate items, with automatic pagination, table segmentation, and index expansion.
+- [DynamoDB Capacity and Item Size Calculator](https://dynobase.dev/dynamodb-capacity-and-item-size-calculator/) - Free tool that measures an item's size against the 400 KB limit, shows which attributes take the bytes, and converts it into read and write capacity units.
+- [DAX Pricing Calculator](https://dynobase.dev/dynamodb-dax-pricing/) - Free calculator for DynamoDB Accelerator (DAX) cluster costs by Region, node type and size, with the break-even point against uncached reads.
 
 ## Uses
 
