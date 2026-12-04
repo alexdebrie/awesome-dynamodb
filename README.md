@@ -1,8 +1,8 @@
+# Awesome DynamoDB [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/6509926/70553550-f033b980-1b40-11ea-9192-759b3b1053b3.png">
 </p>
-
-# Awesome DynamoDB
 
 A handy list of resources for getting up to speed on modeling, operating, and using [Amazon DynamoDB](https://aws.amazon.com/dynamodb/).
 
@@ -102,7 +102,7 @@ Rick's talks:
 - [DynoTable](https://dynotable.com) - Local-first desktop DynamoDB GUI (macOS, Windows, Linux) with a SQL Workbench that adds JOINs, GROUP BY, and aggregations over live tables, an AI agent that runs on your own Amazon Bedrock keys, and staged, IAM-respecting writes.
 - [DynamoDB Capacity and Item Size Calculator](https://dynobase.dev/dynamodb-capacity-and-item-size-calculator/) - Free tool that measures an item's size against the 400 KB limit, shows which attributes take the bytes, and converts it into read and write capacity units.
 - [DAX Pricing Calculator](https://dynobase.dev/dynamodb-dax-pricing/) - Free calculator for DynamoDB Accelerator (DAX) cluster costs by Region, node type and size, with the break-even point against uncached reads.
-- [DynamoDB Cost Calculator](https://calculator.scylladb.com/). Open Source DynamoDB cost analyzer that helps developers understand what their workloads will actually cost
+- [DynamoDB Cost Calculator](https://calculator.scylladb.com/) - Open Source DynamoDB cost analyzer that helps developers understand what their workloads will actually cost.
 
 ## Uses
 
