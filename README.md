@@ -104,6 +104,7 @@ Rick's talks:
 - [DynamoDB Capacity and Item Size Calculator](https://dynobase.dev/dynamodb-capacity-and-item-size-calculator/) - Free tool that measures an item's size against the 400 KB limit, shows which attributes take the bytes, and converts it into read and write capacity units.
 - [DAX Pricing Calculator](https://dynobase.dev/dynamodb-dax-pricing/) - Free calculator for DynamoDB Accelerator (DAX) cluster costs by Region, node type and size, with the break-even point against uncached reads.
 - [DynamoDB Cost Calculator](https://calculator.scylladb.com/) - Open Source DynamoDB cost analyzer that helps developers understand what their workloads will actually cost.
+- [Tables by Serverless Creed](https://tables.serverlesscreed.com) - Desktop DynamoDB GUI for Mac, Windows and Linux that also builds API Gateway and AppSync APIs from your tables. Includes PartiQL, SQL joins over table snapshots, vector search, a single-table modeler, and a local MCP server where agents can only stage writes for your approval.
 
 ## Uses
 
