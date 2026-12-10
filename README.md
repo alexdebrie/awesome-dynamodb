@@ -59,6 +59,7 @@ Rick's talks:
 - [DynamoDB Examples](https://github.com/aws-samples/aws-dynamodb-examples) - An Amazon Web Services and DynamoDB community lead repository containing code and examples for developing with and using Amazon DynamoDB.
 - [Amazon DynamoDB Design Patterns](https://github.com/aws-samples/amazon-dynamodb-design-patterns) - This repo contains sample data models and source code to demonstrate design patterns for Amazon DynamoDB.
 - [The Three DynamoDB Limits You Need to Know](https://www.alexdebrie.com/posts/dynamodb-limits/) - Essential guide to understanding DynamoDB's key limitations.
+- [Learn DynamoDB by Serverless Creed](https://serverlesscreed.com/dynamodb) - Free, hands-on course of 17 quests, from partition keys and queries to GSIs, conditional writes, transactions, batching, pagination and TTL. Each quest animates the request against the table, has you write real AWS SDK v3 code that a simulator checks without running it, and ends with a one-question check. No signup or AWS account needed.
 
 ## Tools
 
