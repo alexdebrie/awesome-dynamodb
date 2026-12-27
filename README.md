@@ -59,6 +59,7 @@ Rick's talks:
 - [DynamoDB Examples](https://github.com/aws-samples/aws-dynamodb-examples) - An Amazon Web Services and DynamoDB community lead repository containing code and examples for developing with and using Amazon DynamoDB.
 - [Amazon DynamoDB Design Patterns](https://github.com/aws-samples/amazon-dynamodb-design-patterns) - This repo contains sample data models and source code to demonstrate design patterns for Amazon DynamoDB.
 - [The Three DynamoDB Limits You Need to Know](https://www.alexdebrie.com/posts/dynamodb-limits/) - Essential guide to understanding DynamoDB's key limitations.
+- [DynamoDB single-table design: one table per bounded context](https://php-freelance.com/blog/dynamodb-single-table-design-per-bounded-context/) - How a modular monolith in PHP splits its tables by bounded context, with the real item layouts, overloaded and sparse indexes, and the trade-offs against one table per application or per aggregate.
 
 ## Tools
 
