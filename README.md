@@ -105,6 +105,7 @@ Rick's talks:
 - [DAX Pricing Calculator](https://dynobase.dev/dynamodb-dax-pricing/) - Free calculator for DynamoDB Accelerator (DAX) cluster costs by Region, node type and size, with the break-even point against uncached reads.
 - [DynamoDB Cost Calculator](https://calculator.scylladb.com/) - Open Source DynamoDB cost analyzer that helps developers understand what their workloads will actually cost.
 - [Tables by Serverless Creed](https://tables.serverlesscreed.com) - Desktop DynamoDB GUI for Mac, Windows and Linux that also builds API Gateway and AppSync APIs from your tables. Includes PartiQL, SQL joins over table snapshots, vector search, a single-table modeler, and a local MCP server where agents can only stage writes for your approval.
+- [DynoStudio](https://dynostudio.dev) - Native desktop DynamoDB studio for macOS and Linux. Includes visual data modeling and deterministic schema inference, extended PartiQL (multi-key GSIs, joins, aggregates, S3 Tables, and OpenSearch) with pre-run Query vs Scan previews, CloudWatch metrics, read-only stage locks, and a local governed MCP gateway.
 
 ## Uses
 
